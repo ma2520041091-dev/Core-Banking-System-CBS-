@@ -14,7 +14,7 @@ The system is developed using:
 
 ##  Features
 
-### 👥 Customer Management
+###  Customer Management
 
 * Add new customers
 * View all customers
@@ -42,7 +42,7 @@ The system is developed using:
 
 ---
 
-## 🔑 Login Credentials
+##  Login Credentials
 
 | Role  | Username | Password |
 | ----- | -------- | -------- |
@@ -89,7 +89,7 @@ cbs-project/
 
 ---
 
-## ⚙️ How to Run the Project
+##  How to Run the Project
 
 1. Install XAMPP
 2. Copy project folder to:
@@ -107,7 +107,7 @@ cbs-project/
 
 ---
 
-## 🔄 Transaction Control (TCL)
+## Transaction Control (TCL)
 
 This project demonstrates:
 
@@ -120,4 +120,4 @@ This project demonstrates:
 
 
 
-This project is for educational purposes only.
+This project is for educational purpose
