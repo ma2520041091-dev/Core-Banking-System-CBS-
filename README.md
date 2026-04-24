@@ -118,6 +118,3 @@ This project demonstrates:
 ---
 
 
-
-
-This project is for educational purpose
